@@ -1,0 +1,122 @@
+body {
+  font-size: 16px;
+  color: #16191c;
+  background: #16191c;
+  font-family: 'Oxygen';
+}
+
+#header-nav{
+
+  background-color: #FEFCFC;
+  border-radius: 0;
+  border: 0;
+}
+
+#blue-bar{
+  background-color: #9CF0FF;
+  height: 15px;
+
+}
+#btn-nav{
+  vertical-align: middle;
+}
+.navbar-header img{
+  
+  width: 150px;
+  height: 150px;
+  margin: 10px 15px 10px 0;
+}
+
+.navbar-brandM{
+ height: 125px;
+ width: 125px;
+ margin: 10px 10px 10px 0;
+
+}
+.navbar-brand {
+  padding-top: 25px;
+}
+
+.navbar-brand h1 { /* Restaurant name */
+  font-family: 'Montserrat', serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  color: #53A3F5;
+  font-size: 2em;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 3px #222;
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: .75;
+}
+.navbar-brand a:hover, .navbar-brand a:focus {
+  text-decoration: none;
+}
+.navbar-brand p { /* Kosher cert */
+  color: #000;
+  text-transform: uppercase;
+  font-size: .7em;
+  margin-top: 10px;
+}
+.navbar-brand p span { /* Star-K */
+  vertical-align: middle;
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 349;
+  font-style: normal;
+}
+
+/* Particles.js Integration Styles */
+
+/* Disable pointer events on the background to allow interaction with particles */
+#bg {
+  pointer-events: none;
+}
+
+/* Style and position the particles container */
+#particles-js {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+/* Ensure elements before the background have higher z-index */
+#bg:before {
+  z-index: 3;
+}
+
+/* Disable pointer events on the wrapper */
+#wrapper {
+  pointer-events: none;
+}
+
+/* Enable pointer events on particles container, icons, navigation, and footer paragraphs */
+#particles-js,
+ul.icons,
+#header nav ul,
+#footer p {
+  pointer-events: auto;
+  user-select: none; /* Prevent user text selection */
+}
+
+/* Allow text selection on footer paragraphs on hover or focus for better accessibility */
+#footer p:hover,
+#footer p:focus,
+#header .inner:hover,
+#header .inner:focus {
+  user-select: auto;
+}
+
+/* Enable pointer events on the main content area */
+#main {
+  pointer-events: auto;
+}
+
+/* Optionally hide the after pseudo-element of the background */
+#bg:after {
+  display: none;
+}

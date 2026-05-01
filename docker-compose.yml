@@ -1,0 +1,22 @@
+
+services:
+  haumapp:
+    build: .
+    ports:
+    - "80:80"
+    depends_on:
+    - base
+    environment:
+      - HOST_IP=${MY_IP:-localhost}
+  base:
+    image: mariadb:10.11
+    ports:
+      - "3308:3306"
+    environment:
+      - MARIADB_ROOT_PASSWORD=haum
+      - MARIADB_DATABASE=rodrigoreyes
+      - MARIADB_USER=idea
+      - MARIADB_PASSWORD=idea123
+    volumes:
+      - ./tablas.sql:/docker-entrypoint-initdb.d/init.sql
+

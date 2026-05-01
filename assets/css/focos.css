@@ -1,0 +1,316 @@
+
+.header-section .main-title {
+    font-family: 'Orbitron', sans-serif !important;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    margin: 0;
+}
+.main-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #5d00ff;
+    margin: 10px auto;
+    box-shadow: 0 0 10px #5d00ff;
+}
+
+/* Estructura base para centrar todo */
+.infotext {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    margin-left: 80px; /* Sidebar cerrada */
+    transition: 0.5s;
+}
+
+/* El contenedor de los botones */
+.botones-container {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+/* El Modal (Overlay) */
+.modal-overlay {
+    display: none; /* Se activa con JS */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidebar.active ~ .infotext {
+    margin-left: 260px;
+}
+
+.control-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    transition: all 0.5s ease; 
+}
+
+/* EFECTO DE RESPLANDOR CUANDO ESTÁ ENCENDIDO */
+.control-card.glow-active {
+    background: rgba(255, 255, 0, 0.05); 
+    border-color: rgba(255, 255, 0, 0.4); 
+    box-shadow: 0 0 40px rgba(255, 255, 0, 0.2), 
+                inset 0 0 20px rgba(255, 255, 0, 0.1); 
+}
+
+/* brillo del foquito */
+.glow-active .foco-img {
+    filter: drop-shadow(0 0 30px rgba(255, 255, 0, 0.8)) brightness(1.2);
+}
+
+.foco-preview-container {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.foco-preview-container img {
+    max-height: 100%;
+    filter: drop-shadow(0 0 15px rgba(255, 255, 0, 0.2));
+}
+
+.botones-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.futurista-modal {
+    background: rgba(20, 20, 25, 0.95) !important;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(93, 0, 255, 0.4) !important;
+    color: white;
+}
+
+.btn-futurista {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: 'Orbitron', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+    background: transparent;
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-new { 
+    border: 1px solid #ffffff; 
+    color: #ffffff; 
+    text-decoration: none;
+}
+.btn-new:hover { 
+    background: rgba(255, 255, 255, 0.1); 
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2); 
+}
+
+/* Botón Editar (Amarillo/Oro) */
+.btn-edit {
+    border: 1px solid #ffcc00;
+    color: #ffcc00;
+}
+.btn-edit:hover {
+    background: rgba(255, 204, 0, 0.1);
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+}
+/* Botón borrar (rojo) */
+.btn-delete { 
+    border: 1px solid #ff0055; 
+    color: #ff0055; 
+}
+.btn-delete:hover { 
+    background: rgba(255, 0, 85, 0.1); 
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.3); 
+}
+
+/* Botón Guardar dentro del Modal (Morado) */
+.btn-save {
+    background: rgba(93, 0, 255, 0.2);
+    border: 1px solid #5d00ff;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.btn-save:hover {
+    background: #5d00ff;
+    box-shadow: 0 0 20px rgba(93, 0, 255, 0.6);
+}
+
+/* Botón Cancelar */
+.btn-cancel {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+/* --- Inputs y Labels --- */
+.label-futurista {
+    display: block;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'Michroma', sans-serif;
+    font-size: 0.8rem;
+}
+/* Select futurista */
+.select-futurista {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    color: white;
+    font-family: 'Michroma', sans-serif;
+    outline: none;
+    cursor: pointer;
+}
+
+.select-futurista option {
+    background: #16191c;
+    color: white;
+    border-radius: 18px;
+}
+
+/* Animación de pulso para el foco encendido */
+.foco-img {
+    max-width: 150px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.foco-img:active {
+    transform: scale(0.9);
+}
+
+/* Esto se activará cuando foco.js añada la clase 'foco-on' a la imagen */
+.foco-img.foco-on {
+    filter: drop-shadow(0 0 30px rgba(255, 255, 0, 0.6)) brightness(1.2);
+    transform: scale(1.05);
+}
+
+.input-futurista {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-futurista:focus {
+    border-color: #5d00ff;
+    box-shadow: 0 0 10px rgba(93, 0, 255, 0.3);
+}
+
+
+/* --- Modal Interior --- */
+.modal-content-futurista {
+    background: rgba(20, 23, 26, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 0 40px rgba(0,0,0,0.8);
+}
+
+.modal-header h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: white;
+    margin: 0;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    /* 1. Forzamos que nada pueda salirse del ancho de la pantalla */
+    html, body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    .infotext {
+        margin-left: 0 !important; /* Quitamos espacio de sidebar */
+        padding: 80px 15px 20px 15px; /* Espacio para la H flotante */
+        width: 100%;
+        box-sizing: border-box; /* Fundamental: incluye el padding en el 100% */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* 2. Centrado total del título */
+    .header-section {
+        width: 100%;
+        text-align: center;
+    }
+
+    .main-title {
+        font-size: 1.8rem; /* Un poco más pequeño para que no rompa línea */
+        width: 100%;
+        display: block;
+    }
+
+    /* 3. Ajuste de la Card para que no desborde */
+    .control-card {
+        width: 95%; /* Ocupa casi todo el ancho pero con margen */
+        max-width: none; 
+        padding: 20px;
+        box-sizing: border-box; /* Evita que el padding la empuje hacia afuera */
+        margin: 20px auto; /* Centrado horizontal */
+    }
+
+    /* 4. Botones en columna para que no choquen */
+    .botones-container {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .btn-futurista {
+        width: 100%; /* Botones de ancho completo, más fáciles de tocar */
+        justify-content: center;
+    }
+}

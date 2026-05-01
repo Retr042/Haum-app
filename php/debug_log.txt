@@ -1,0 +1,427 @@
+2024-11-19 23:48:34 - Datos recibidos:
+Array
+(
+    [id_usuario] => Roy
+    [id_lugar] => Room2
+)
+
+ID Usuario: Roy
+ID Lugar: Room2
+ID Tarjeta encontrada: 92599c1d
+Resultado eliminación: Éxito
+Filas afectadas: 2
+2024-11-19 23:48:35 - Datos recibidos:
+Array
+(
+    [id_usuario] => Roy
+    [id_lugar] => Room2
+)
+
+ID Usuario: Roy
+ID Lugar: Room2
+ID Tarjeta encontrada: 92599c1d
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2024-11-19 23:51:19 - Datos recibidos:
+Array
+(
+    [id_usuario] => juanma
+    [id_lugar] => Room3
+)
+
+ID Usuario: juanma
+ID Lugar: Room3
+ID Tarjeta encontrada: 	abcdefg
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2024-11-19 23:51:20 - Datos recibidos:
+Array
+(
+    [id_usuario] => juanma
+    [id_lugar] => Room3
+)
+
+ID Usuario: juanma
+ID Lugar: Room3
+ID Tarjeta encontrada: 	abcdefg
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2024-11-19 23:51:30 - Datos recibidos:
+Array
+(
+    [id_usuario] => juanma
+    [id_lugar] => Room1
+)
+
+ID Usuario: juanma
+ID Lugar: Room1
+ID Tarjeta encontrada: 	abcdefg
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2024-11-19 23:51:49 - Datos recibidos:
+Array
+(
+    [id_usuario] => Roy
+    [id_lugar] => Room2
+)
+
+ID Usuario: Roy
+ID Lugar: Room2
+ID Tarjeta encontrada: 92599c1d
+Resultado eliminación: Éxito
+Filas afectadas: 2
+2024-11-19 23:51:50 - Datos recibidos:
+Array
+(
+    [id_usuario] => Roy
+    [id_lugar] => Room2
+)
+
+ID Usuario: Roy
+ID Lugar: Room2
+ID Tarjeta encontrada: 92599c1d
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2024-11-19 23:53:18 - Datos recibidos:
+Array
+(
+    [id_usuario] => carlos
+    [id_lugar] => Room1
+)
+
+ID Usuario: carlos
+ID Lugar: Room1
+ID Tarjeta encontrada: d2922321
+Resultado eliminación: Éxito
+Filas afectadas: 2
+2024-11-19 23:53:20 - Datos recibidos:
+Array
+(
+    [id_usuario] => carlos
+    [id_lugar] => Room1
+)
+
+ID Usuario: carlos
+ID Lugar: Room1
+ID Tarjeta encontrada: d2922321
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2024-11-19 23:59:10 - Datos recibidos:
+Array
+(
+    [id_usuario] => Roy
+    [id_lugar] => Room4
+)
+
+ID Usuario: Roy
+ID Lugar: Room4
+ID Tarjeta encontrada: 92599c1d
+Resultado eliminación: Éxito
+Filas afectadas: 2
+2024-11-19 23:59:12 - Datos recibidos:
+Array
+(
+    [id_usuario] => Roy
+    [id_lugar] => Room4
+)
+
+ID Usuario: Roy
+ID Lugar: Room4
+ID Tarjeta encontrada: 92599c1d
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2024-11-20 00:00:39 - Datos recibidos:
+Array
+(
+    [id_usuario] => Roy
+    [id_lugar] => Room5
+)
+
+ID Usuario: Roy
+ID Lugar: Room5
+ID Tarjeta encontrada: 92599c1d
+Resultado eliminación: Éxito
+Filas afectadas: 2
+2024-11-22 22:45:53 - Datos recibidos:
+Array
+(
+    [id_usuario] => juanma
+    [id_lugar] => Room2
+)
+
+ID Usuario: juanma
+ID Lugar: Room2
+ID Tarjeta encontrada: abcdefg
+2024-11-22 22:45:54 - Datos recibidos:
+Array
+(
+    [id_usuario] => juanma
+    [id_lugar] => Room2
+)
+
+ID Usuario: juanma
+ID Lugar: Room2
+ID Tarjeta encontrada: abcdefg
+2024-11-22 22:46:05 - Datos recibidos:
+Array
+(
+    [id_usuario] => juanma
+    [id_lugar] => Room2
+)
+
+ID Usuario: juanma
+ID Lugar: Room2
+ID Tarjeta encontrada: abcdefg
+2024-11-22 22:46:06 - Datos recibidos:
+Array
+(
+    [id_usuario] => juanma
+    [id_lugar] => Room2
+)
+
+ID Usuario: juanma
+ID Lugar: Room2
+ID Tarjeta encontrada: abcdefg
+Resultado eliminación: Falló
+Filas afectadas: -1
+Excepción: Error al ejecutar la eliminación: Lock wait timeout exceeded; try restarting transaction
+Resultado eliminación: Falló
+Filas afectadas: -1
+Excepción: Error al ejecutar la eliminación: Lock wait timeout exceeded; try restarting transaction
+Resultado eliminación: Falló
+Filas afectadas: -1
+Excepción: Error al ejecutar la eliminación: Lock wait timeout exceeded; try restarting transaction
+Resultado eliminación: Falló
+Filas afectadas: -1
+Excepción: Error al ejecutar la eliminación: MySQL server has gone away
+2024-12-13 17:26:15 - Datos recibidos:
+Array
+(
+    [id_usuario] => carlos
+    [id_lugar] => Room5
+)
+
+ID Usuario: carlos
+ID Lugar: Room5
+ID Tarjeta encontrada: d2922321
+Resultado eliminación: Éxito
+Filas afectadas: 2
+2024-12-13 17:26:16 - Datos recibidos:
+Array
+(
+    [id_usuario] => carlos
+    [id_lugar] => Room5
+)
+
+ID Usuario: carlos
+ID Lugar: Room5
+ID Tarjeta encontrada: d2922321
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2024-12-13 17:26:43 - Datos recibidos:
+Array
+(
+    [id_usuario] => carlos
+    [id_lugar] => Room4
+)
+
+ID Usuario: carlos
+ID Lugar: Room4
+ID Tarjeta encontrada: d2922321
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2024-12-13 17:26:44 - Datos recibidos:
+Array
+(
+    [id_usuario] => carlos
+    [id_lugar] => Room4
+)
+
+ID Usuario: carlos
+ID Lugar: Room4
+ID Tarjeta encontrada: d2922321
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2025-09-27 04:41:16 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2025-09-27 04:41:17 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2025-09-27 06:33:42 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2025-09-27 06:33:43 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2025-09-27 06:34:43 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room2
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room2
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2025-09-27 06:34:44 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room2
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room2
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2025-09-27 06:42:13 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2025-09-27 06:42:15 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2025-09-27 06:44:07 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2025-09-27 06:44:08 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2025-09-27 07:02:09 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2025-09-27 07:02:10 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar
+2025-09-27 07:10:03 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 1
+2025-09-27 07:10:04 - Datos recibidos:
+Array
+(
+    [id_usuario] => Prueba1
+    [id_lugar] => Room1
+)
+
+ID Usuario: Prueba1
+ID Lugar: Room1
+ID Tarjeta encontrada: b3251494
+Resultado eliminación: Éxito
+Filas afectadas: 0
+Excepción: No se encontró el acceso para eliminar

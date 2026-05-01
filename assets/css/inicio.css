@@ -1,0 +1,143 @@
+@font-face {
+    font-family: 'Michroma';
+    src: url('/rodrigoreyes10/assets/fonts/Michroma/Michroma-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('/rodrigoreyes10/assets/fonts/Orbitron/Orbitron-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.infotext {
+  font-family: 'Michroma', 'sans serif' !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin-left: 80px; /* Margen para no chocar con sidebar */
+    color: white;
+    transition: margin-left 0.5s ease;
+    padding: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Empujar contenido si el sidebar se activa */
+.sidebar.active ~ .infotext {
+    margin-left: 260px;
+}
+
+.main-title {
+    font-size: clamp(2rem, 3vw, 2rem);
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    text-align: center;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+    letter-spacing: 2px;
+}
+
+.ip-container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 25px 50px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.ip-container:hover {
+    transform: translateY(-5px); 
+    border-color: rgba(93, 0, 255, 0.4);
+}
+
+
+#ipDisplay {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(93, 0, 255, 0.8); 
+}
+
+.instrucciones-card{
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid #5d00ff; 
+  padding: 0.5vh;
+  margin: 1vh;
+  backdrop-filter: blur(10px);
+  border-radius: 0 15px 15px 0;
+  transition: 0.3s;
+  text-align:center;
+  cursor: pointer;
+    overflow: hidden;
+    max-height: 50px; 
+    max-width: 80vw;
+    transition: max-height 0.5s cubic-bezier(0, 1, 0, 1); /* Animación suave */
+}
+
+
+.instrucciones-card.active {
+    max-height: 3000px; 
+    transition: max-height 0.5s ease-in-out;
+}
+
+.instrucciones-card i.bx-flashing {
+    transition: transform 0.3s ease;
+}
+
+.instrucciones-card.active i.bx-flashing {
+    transform: rotate(180deg);
+    animation: none; /* Opcional: deja de parpadear cuando está abierta */
+}
+
+.instrucciones-card:hover {
+    background: rgba(93, 0, 255, 0.05);
+    box-shadow: -5px 0 20px rgba(93, 0, 255, 0.2);
+}
+
+.parrafo-instruccion{
+  padding: 1vw;
+}
+
+.tutorial_image {
+    width: 100%;       /* Ocupa todo el ancho disponible de la card */
+    max-width: 300px;  /* Pero no dejes que crezca más de 300px (para que no se pixelee) */
+    height: auto;      /* IMPORTANTE: Mantiene la proporción original sin deformar */
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 1px solid rgba(93, 0, 255, 0.3); /* Borde neón sutil */
+    box-shadow: 0 0 15px rgba(93, 0, 255, 0.2);
+    display: block;    /* Para que respete márgenes */
+    margin-left: auto;
+    margin-right: auto;
+}
+.parrafo-instruccion span {
+    color: #5d00ff; 
+    font-weight: bold;
+    text-shadow: 0 0 8px rgba(93, 0, 255, 0.6);
+    font-family: 'Orbitron', sans-serif; 
+}
+
+@media (max-width:768px){
+  .infotext{
+    font-size: 0.8rem;
+    display: flex;
+    justify-content: baseline;
+    overflow-wrap: break-word;
+  }
+  .instrucciones-card{
+    max-height: 43px;
+    width: 90%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  h2{
+    font-size: small;
+  }
+}

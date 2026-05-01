@@ -1,0 +1,214 @@
+@font-face {
+    font-family: 'BadeenDisplay';
+    src: url('../fonts/Badeen-Display/BadeenDisplay-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Michroma';
+    src: url('/rodrigoreyes10/assets/fonts/Michroma/Michroma-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('/rodrigoreyes10/assets/fonts/Orbitron/Orbitron-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.03); /* Fondo traslúcido como el login */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+	box-shadow: 10px 0 30px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column; /* Alinea logo arriba y lista abajo */
+    padding: 0; /* sin paddings para aprovechar el 100% del alto */
+    transition: .5s;
+    z-index: 1000;
+}
+
+.sidebar.active {
+    width: 260px;
+}
+
+.sidebar .logo-menu {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+    position: relative;
+}
+
+/* El texto "Haum" que aparece al abrir */
+.sidebar .logo-menu .logo {
+    font-family: 'BadeenDisplay', sans-serif !important;
+    color: #fff;
+    opacity: 0;
+    pointer-events: none;
+    font-weight: 400;
+    font-size: 2.5rem;
+    margin: 0;
+    margin-left: 20px; /* Margen para que no pegue al borde al abrir */
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: all 0.5s ease-in-out;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    white-space: nowrap;
+}
+
+.sidebar.active .logo-menu .logo {
+    opacity: 1;
+}
+
+/* El botón "H" perfectamente centrado */
+.sidebar .logo-menu .toggle-btn {
+    font-family: 'BadeenDisplay', sans-serif !important;
+    position: absolute;
+    /* Centrado absoluto basado en el ancho de la barra cerrada */
+    left: 0;
+    width: 80px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    color: #fff;
+    cursor: pointer;
+    font-weight: 400;
+    font-size: 1.8rem;
+    margin: 0;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: all 0.5s ease-in-out;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* Al abrir, movemos la H al final de la barra expandida */
+.sidebar.active .logo-menu .toggle-btn {
+    left: 190px; /* Ajustado para quedar al final de los 260px */
+}
+
+/* Estilos de la lista */
+.sidebar .list {
+    margin: 0; 
+    padding: 0;
+    flex-grow: 1; /* Esto hace que la lista se estire hasta el fondo */
+    display: flex;
+    flex-direction: column; /* Los items se apilan verticalmente */
+    justify-content: space-around; /* Reparte el espacio sobrante ENTRE los items */
+}
+
+.list-item {
+    list-style: none;
+    width: 100%;
+    height: 60px;
+    margin: 5px 0;
+}
+
+.list-item a {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: 0.3s;
+    height: 100%;
+	border: 1px solid transparent;
+}
+
+.list-item a:hover {
+    background: rgba(93, 0, 255, 0.15); /* Tinte morado del login */
+    border: 1px solid rgba(93, 0, 255, 0.3);
+    box-shadow: 0 0 15px rgba(93, 0, 255, 0.2);
+    color: #fff;
+}
+
+.list-item:last-child a:hover {
+    background: rgba(255, 0, 85, 0.1);
+    border: 1px solid rgba(255, 0, 85, 0.3);
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.2);
+}
+
+/* Iconos alineados verticalmente con la H */
+.list-item a i {
+    min-width: 80px; /* IGUAL al ancho de la sidebar cerrada */
+    height: 100%;
+    line-height: 60px; /* Centrado vertical */
+    text-align: center;
+    font-size: 22px;
+}
+
+.sidebar .link-name {
+    opacity: 0;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.sidebar.active .link-name {
+    opacity: 1;
+}
+
+/* SECCION DE MEDIA QUERIES PARA CELULAR/MOVILES */
+@media (max-width: 600px) {
+    html, body {
+        overflow-x: hidden;
+    }
+
+    .sidebar {
+        left: -260px; /* se esconde la sidebar*/
+        width: 260px;
+        transition: 0.5s ease-in-out;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    /* EL AJUSTE PARA LA H */
+    .sidebar .logo-menu .toggle-btn {
+        position: fixed !important;
+        /* IMPORTANTE: cuando la bbarra está en -260px, 
+           ponemos el botón en 280px para que aparezca en el margen izquierdo (20px reales) */
+        left: 280px !important; 
+        top: 20px !important;
+        width: 50px !important;
+        height: 50px !important;
+        background: rgba(93, 0, 255, 0.9) !important; /* fondo morado para le boton */
+        color: #fff !important;
+        z-index: 9999 !important;
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(93, 0, 255, 0.5);
+        transition: 0.5s ease-in-out;
+    }
+
+    
+    .sidebar.active .logo-menu .toggle-btn {
+        left: 200px !important; /* Se mete dentro de la barra abierta */
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+
+    .infotext {
+        margin-left: 0 !important;
+        width: 100%;
+        padding: 100px 20px 20px 20px;
+    }
+}
+
+.link-name{
+	font-family: 'Michroma', 'sans serif' !important;
+}

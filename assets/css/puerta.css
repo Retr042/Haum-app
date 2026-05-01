@@ -1,0 +1,399 @@
+/* --- VARIABLES Y RESET --- */
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --neon-purple: #5d00ff;
+    --neon-red: #ff0055;
+    --neon-gold: #ffcc00;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Michroma', sans-serif; 
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.infotext {
+    margin-left: 80px; /* Espacio para sidebar */
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.5s;
+    width: calc(100% - 80px);
+}
+
+/* --- HEADER Y AVATAR --- */
+.header-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.user-img {
+    width: 80px;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2));
+    margin-bottom: 15px;
+}
+
+/* --- TABLA FUTURISTA --- */
+main.table {
+    width: 100%;
+    max-width: 1000px;
+    background-color: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.table__header {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-radius: 18px;
+}
+
+.table-title {
+    font-family: 'Orbitron', sans-serif !important;
+    color: white;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.search-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 1px solid var(--glass-border);
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.search-box:focus-within {
+    border-color: var(--neon-purple);
+    box-shadow: 0 0 10px rgba(93, 0, 255, 0.3);
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    padding-left: 10px;
+}
+
+/* --- CUERPO DE LA TABLA --- */
+.table__body {
+    width: 100%;
+    max-height: 60vh;
+    overflow: auto;
+    border-radius: 18px;
+    border: 1px solid rgba(93, 0, 255, 0.3);
+    box-shadow: 0 0 35px rgba(49, 2, 59, 0.8);
+    
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    position: sticky;
+    top: 0;
+    background-color: rgba(93, 0, 255, 0.1);
+    color: white;
+    padding: 15px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.8rem;
+    text-align: left;
+    z-index: 2;
+}
+
+tbody td {
+    padding: 15px;
+    color: rgba(255, 255, 255, 0.8);
+    border-bottom: 1px solid var(--glass-border);
+    font-size: 0.85rem;
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Badge ID Tarjeta */
+.badge-card {
+    background: rgba(93, 0, 255, 0.2);
+    border: 1px solid var(--neon-purple);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-family: monospace;
+    color: #a370ff;
+}
+
+/* Acciones */
+.actions-cell {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-icon {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    border-radius: 8px;
+    transition: 0.3s;
+    text-decoration: none;
+    color: white;
+}
+
+.btn-icon.edit { border: 1px solid var(--neon-gold); color: var(--neon-gold); }
+.btn-icon.edit:hover { background: var(--neon-gold); color: black; }
+
+.btn-icon.delete { border: 1px solid var(--neon-red); color: var(--neon-red); }
+.btn-icon.delete:hover { background: var(--neon-red); color: white; }
+
+/* --- MODAL (OVERLAY) --- */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content-futurista {
+    background: rgba(20, 23, 26, 0.98);
+    border: 1px solid var(--neon-purple);
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 0 50px rgba(0,0,0,1);
+}
+
+.modal-header h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* --- RESPONSIVE IPHONE --- */
+@media (max-width: 768px) {
+    .infotext {
+        margin-left: 0;
+        width: 100%;
+        padding-top: 100px;
+    }
+
+    .table__header {
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    thead { display: none; } /* Ocultar cabecera en móvil para diseño card */
+
+    tbody td {
+        display: block;
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    tbody td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        width: 45%;
+        text-align: left;
+        font-weight: bold;
+        color: var(--neon-purple);
+    }
+}
+
+/* --- BOTONES GENERALES --- */
+.btn-futurista {
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-family: 'Orbitron', sans-serif !important;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: transparent;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px auto;
+}
+
+/* Botón Añadir Nuevo (Blanco Neón) */
+.btn-new {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+.btn-new:hover {
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+/* --- ESTILOS INTERNOS DEL MODAL --- */
+.modal-content-futurista {
+    background: rgba(15, 15, 20, 0.95);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid var(--neon-purple);
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 0 40px rgba(93, 0, 255, 0.3);
+    color: white;
+}
+
+.modal-header h3 {
+    font-family: 'Orbitron', sans-serif !important;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.desc-text {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+/* Inputs y Selects dentro del Modal */
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    color: var(--neon-purple);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.select-futurista, .input-futurista, .select-futurista-table {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: white;
+    font-family: 'Michroma', sans-serif;
+    outline: none;
+    transition: 0.3s;
+}
+
+.select-futurista:focus, .input-futurista:focus {
+    border-color: var(--neon-purple);
+    box-shadow: 0 0 10px rgba(93, 0, 255, 0.2);
+}
+
+.select-futurista option, .select-futurista-table option {
+    background: #16191c;
+    color: white;
+    border-radius: 18px;
+}
+
+/* --- BOTONES DE ACCIÓN DEL MODAL --- */
+.modal-footer {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn-save {
+    flex: 2;
+    background: rgba(93, 0, 255, 0.2);
+    border: 1px solid var(--neon-purple);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-family: 'Orbitron', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-save:hover {
+    background: var(--neon-purple);
+    box-shadow: 0 0 20px rgba(93, 0, 255, 0.5);
+}
+
+.btn-cancel {
+    flex: 1;
+    background: transparent;
+    border: 1px solid var(--neon-red);
+    color: var(--neon-red);
+    padding: 12px;
+    border-radius: 10px;
+    font-family: 'Orbitron', sans-serif;
+    cursor: pointer;
+}
+
+/* Links (Crear cuenta / Nueva Cerradura) */
+.modal-links {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-f {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    font-size: 0.75rem;
+    transition: 0.3s;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.link-f:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Cerrar (X) */
+.close-modal {
+    float: right;
+    font-size: 1.5rem;
+    cursor: pointer;
+    line-height: 1;
+}
